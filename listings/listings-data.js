@@ -3,6 +3,26 @@
 (function () {
   var TOOL = [
  {
+  "name": "1705 Wait Ave",
+  "address": "1705 Wait Ave",
+  "city": "Wake Forest, NC 27587",
+  "type": "For Sale",
+  "price": "$800,000",
+  "size": "2.00 AC · 1,675 SF",
+  "zoning": "HD - Highway District (Wake County)",
+  "available": "Available",
+  "use": "Land",
+  "broker": "Mike Wilen",
+  "highlights": "2.00 acres on Hwy 98/Wait Avenue. Wake Forest annexation and rezoning required. Adjacent to new Wake Forest fire station",
+  "flyer": "https://www.southatlanticsites.com/listings/1705-wait-ave-wake-forest/",
+  "page": "https://www.southatlanticsites.com/listings/1705-wait-ave-wake-forest/",
+  "img": "",
+  "crop": 50,
+  "lat": 35.96773,
+  "lng": -78.471845,
+  "tool": true
+ },
+ {
   "name": "1548 E Williams St",
   "address": "1548 E Williams St",
   "city": "Apex, NC 27539",
