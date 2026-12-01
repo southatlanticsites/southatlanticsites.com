@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T20:57:45.167Z",
-  "count": 4,
+  "updated": "2026-12-01T21:01:30.568Z",
+  "count": 5,
   "listings": [
     {
       "url": "https://www.southatlanticsites.com/listings/1705-wait-ave-wake-forest/",
@@ -106,6 +106,41 @@
         "tool": true
       },
       "slug": "5326-us-hwy-70-business-clayton"
+    },
+    {
+      "url": "https://www.southatlanticsites.com/listings/101-trotter-st-roxboro/",
+      "title": "Hard Corner Site for Ground Lease on S Madison Blvd (US 158-501)",
+      "address": "101 Trotter St",
+      "city": "Roxboro, NC 27573",
+      "offering": "For Lease",
+      "status": "Available",
+      "type": "Land",
+      "price": "Lease Rate: Call for pricing",
+      "size": "0.51 Acres",
+      "photo": "",
+      "flyer": "https://www.southatlanticsites.com/listings/101-trotter-st-roxboro/101-trotter-st-roxboro-flyer.pdf",
+      "updated": "2026-12-01T21:01:30.568Z",
+      "card": {
+        "name": "101 Trotter St",
+        "address": "101 Trotter St",
+        "city": "Roxboro, NC 27573",
+        "type": "For Lease",
+        "price": "Call for pricing",
+        "size": "0.51 AC",
+        "zoning": "B-1",
+        "available": "Available",
+        "use": "Land",
+        "broker": "Mike Wilen",
+        "highlights": "~0.51 AC. Hard corner site with full access and great visibility. Located on Roxboro's busiest commercial corridor. Walmart and new Chik-Fil-a less than 1 mile south",
+        "flyer": "https://www.southatlanticsites.com/listings/101-trotter-st-roxboro/",
+        "page": "https://www.southatlanticsites.com/listings/101-trotter-st-roxboro/",
+        "img": "",
+        "crop": 50,
+        "lat": 36.38633,
+        "lng": -78.988304,
+        "tool": true
+      },
+      "slug": "101-trotter-st-roxboro"
     },
     {
       "url": "https://www.southatlanticsites.com/listings/clayton-blvd-gordon-rd-clayton/",

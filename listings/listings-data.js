@@ -63,6 +63,26 @@
   "tool": true
  },
  {
+  "name": "101 Trotter St",
+  "address": "101 Trotter St",
+  "city": "Roxboro, NC 27573",
+  "type": "For Lease",
+  "price": "Call for pricing",
+  "size": "0.51 AC",
+  "zoning": "B-1",
+  "available": "Available",
+  "use": "Land",
+  "broker": "Mike Wilen",
+  "highlights": "~0.51 AC. Hard corner site with full access and great visibility. Located on Roxboro's busiest commercial corridor. Walmart and new Chik-Fil-a less than 1 mile south",
+  "flyer": "https://www.southatlanticsites.com/listings/101-trotter-st-roxboro/",
+  "page": "https://www.southatlanticsites.com/listings/101-trotter-st-roxboro/",
+  "img": "",
+  "crop": 50,
+  "lat": 36.38633,
+  "lng": -78.988304,
+  "tool": true
+ },
+ {
   "name": "SEC Clayton Blvd (US-70 Bus) & Gordon Rd",
   "address": "SEC Clayton Blvd (US-70 Bus) & Gordon Rd",
   "city": "Clayton, NC 27520",
