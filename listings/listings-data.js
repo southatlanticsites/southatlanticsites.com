@@ -13,7 +13,7 @@
   "available": "Available",
   "use": "Land",
   "broker": "Mike Wilen",
-  "highlights": "2.00 acres on Hwy 98/Wait Avenue. Wake Forest annexation and rezoning required. Adjacent to new Wake Forest fire station",
+  "highlights": "2.00 acres on Hwy 98/Wait Avenue. Wake Forest annexation and rezoning recommended. Adjacent to new Wake Forest fire station",
   "flyer": "https://www.southatlanticsites.com/listings/1705-wait-ave-wake-forest/",
   "page": "https://www.southatlanticsites.com/listings/1705-wait-ave-wake-forest/",
   "img": "",
