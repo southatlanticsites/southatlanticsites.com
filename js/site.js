@@ -32,23 +32,6 @@
   }, 3000);
 })();
 
-// Contact form: posts to the Google Form through a hidden iframe, then shows a confirmation.
-(function () {
-  const form = document.getElementById('contact-form');
-  const sink = document.getElementById('gform-sink');
-  if (!form || !sink) return;
-  let submitted = false;
-  form.addEventListener('submit', () => {
-    submitted = true;
-    const btn = form.querySelector('button');
-    btn.textContent = 'Sending…';
-    btn.disabled = true;
-  });
-  sink.addEventListener('load', () => {
-    if (!submitted) return;
-    form.innerHTML = '<p class="sent">Thanks. Your message is in. A broker will reply within 24 hours.</p>';
-  });
-})();
 
 // Subscribe box: submits to MailerLite in the background and confirms in place.
 // Without JavaScript the form still posts normally through the hidden iframe.

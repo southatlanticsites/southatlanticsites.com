@@ -138,7 +138,7 @@ section{padding:clamp(64px,8vw,112px) 0}
 /* Contact */
 .contact{background:var(--navy);color:var(--white)}
 .contact .sec-head .eyebrow{color:var(--gold)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px)}
+.contact-grid{display:grid;grid-template-columns:1fr;gap:clamp(32px,5vw,80px)}
 .contact-grid .lede{color:var(--muted-on-navy);max-width:44ch;font-size:1.1rem}
 .contact-lines{margin-top:32px;display:grid;gap:18px;border-top:1px solid var(--line-on-navy);padding-top:24px}
 .contact-lines small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-on-navy);margin-bottom:3px}
