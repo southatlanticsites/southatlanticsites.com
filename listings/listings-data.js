@@ -121,6 +121,26 @@
   "lat": 35.607335,
   "lng": -78.415473,
   "tool": true
+ },
+ {
+  "name": "67 JR Rd",
+  "address": "67 JR Rd",
+  "city": "Selma, NC 27576",
+  "type": "For Lease",
+  "price": "$18.00 PSF NNN",
+  "size": "8.43 AC · 7,441 – 12,875",
+  "zoning": "IB — Interchange Business",
+  "available": "Available",
+  "use": "Retail",
+  "broker": "Cameron Wilson & Joe Cabral",
+  "highlights": "At Eastfield Crossing. 71,594 SF total multi-tenant retail center. Visibility from both I-95 and US-70. Direct connectivity to I-95 via Exit 97",
+  "flyer": "https://www.southatlanticsites.com/listings/67-jr-rd-selma/",
+  "page": "https://www.southatlanticsites.com/listings/67-jr-rd-selma/",
+  "img": "https://www.southatlanticsites.com/listings/67-jr-rd-selma/img/photo-1.jpg",
+  "crop": 50,
+  "lat": 35.517068,
+  "lng": -78.289144,
+  "tool": true
  }
 ];
   if (typeof LISTINGS === "undefined" || !Array.isArray(LISTINGS)) return;
