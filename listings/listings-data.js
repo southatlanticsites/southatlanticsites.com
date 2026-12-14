@@ -3,6 +3,26 @@
 (function () {
   var TOOL = [
  {
+  "name": "1002 Big Oak Court",
+  "address": "1002 Big Oak Court",
+  "city": "Knightdale, NC 27545",
+  "type": "For Sale or Ground Lease",
+  "price": "Sale Price: $1,200,000 | Ground Lease: Ground Lease Negotiable",
+  "size": "1.55 AC",
+  "zoning": "NMX-CD (Neighborhood Mixed-Use — Conditional District)",
+  "available": "Available",
+  "use": "Land",
+  "broker": "Cameron Wilson",
+  "highlights": "Perfect for: medical office, childcare, hotel, small retail. Zoning: NMX-CD (Neighborhood Mixed-Use — Conditional District). 38,000 VPD on Knightdale Blvd (US-64); 47,200 VPD on I-540",
+  "flyer": "https://www.southatlanticsites.com/listings/1002-big-oak-court-knightdale/",
+  "page": "https://www.southatlanticsites.com/listings/1002-big-oak-court-knightdale/",
+  "img": "https://www.southatlanticsites.com/listings/1002-big-oak-court-knightdale/img/photo-1.jpg",
+  "crop": 50,
+  "lat": 35.794738,
+  "lng": -78.512603,
+  "tool": true
+ },
+ {
   "name": "1705 Wait Ave",
   "address": "1705 Wait Ave",
   "city": "Wake Forest, NC 27587",
