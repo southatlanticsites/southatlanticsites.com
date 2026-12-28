@@ -83,6 +83,26 @@
   "tool": true
  },
  {
+  "name": "832 Purser Dr, Suite 201",
+  "address": "832 Purser Dr, Suite 201",
+  "city": "Raleigh, NC 27603",
+  "type": "For Sublease",
+  "price": "$17.52/SF/year ($4,380/month)",
+  "size": "0.95 AC · 3,000 SF",
+  "zoning": "LI (Light Industrial, Garner Zoning)",
+  "available": "Available",
+  "use": "Flex",
+  "broker": "Cameron Wilson",
+  "highlights": "Zoning: LI (Light Industrial, Garner Zoning). Drive-in roll-up door. Mezzanine space",
+  "flyer": "https://www.southatlanticsites.com/listings/832-purser-dr-suite-201-raleigh/",
+  "page": "https://www.southatlanticsites.com/listings/832-purser-dr-suite-201-raleigh/",
+  "img": "https://www.southatlanticsites.com/listings/832-purser-dr-suite-201-raleigh/img/photo-1.jpg",
+  "crop": 50,
+  "lat": 35.717348,
+  "lng": -78.663111,
+  "tool": true
+ },
+ {
   "name": "101 Trotter St",
   "address": "101 Trotter St",
   "city": "Roxboro, NC 27573",
