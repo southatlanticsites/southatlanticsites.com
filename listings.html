@@ -208,7 +208,7 @@ function openListing(i, marker) {
       </div>
       ${l.highlights ? `<div class="iw-hi">${esc(l.highlights)}</div>` : ''}
       ${l.broker ? `<div class="iw-broker">Broker: ${esc(l.broker)}</div>` : ''}
-      <a class="iw-btn" href="${esc(l.flyer)}" target="_blank" rel="noopener">View flyer (PDF)</a>
+      <a class="iw-btn" href="${esc(l.flyer)}" target="_blank" rel="noopener">${l.page ? 'View listing' : 'View flyer (PDF)'}</a>
     </div>`);
   infoWindow.open(map, marker);
   document.querySelectorAll('.lcard').forEach((c) => c.classList.remove('active'));
