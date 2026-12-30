@@ -6,7 +6,7 @@
 <title>6.10 Acres with NC 55 Frontage | For Sale | South Atlantic Sites</title>
 <meta name="description" content="For Sale · Land · 6.10 Acres with NC 55 Frontage · 1548 E Williams St, Apex, NC 27539">
 
-<meta name="sas-build" content="20261110171825-580p">
+<meta name="sas-build" content="20261230155109-yarh">
 <meta property="og:title" content="6.10 Acres with NC 55 Frontage">
 <meta property="og:description" content="For Sale · Land · 1548 E Williams St, Apex, NC 27539">
 <meta property="og:image" content="https://www.southatlanticsites.com/listings/1548-e-williams-st-apex/img/photo-1.jpg">
@@ -177,6 +177,48 @@
     .viewer .arrow { width:40px; height:40px; font-size:22px; }
   }
   [hidden] { display:none !important; }
+  /* Top of the page: title + price, then the photo with the contact column beside it */
+  .lhead { background:#fff; }
+  .lhead .wrap { display:flex; flex-wrap:wrap; gap:14px 40px; align-items:flex-end; justify-content:space-between; padding-top:26px; padding-bottom:18px; }
+  .lhead h1 { margin:0; font-size:clamp(28px, 4vw, 44px); line-height:1.1; color:var(--navy); max-width:820px; }
+  .lhead .sub { font-size:clamp(16px, 2vw, 19px); margin-top:6px; color:var(--muted); }
+  .lhead .tag { font-family:Montserrat, sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.06em; margin-top:6px; font-size:14px; color:#b28b00; }
+  .lhead .prices { gap:30px; text-align:right; }
+  .lhead .price .v { color:var(--navy); font-size:clamp(22px, 3vw, 32px); }
+  .lhead .price .k { color:var(--muted); font-size:13px; letter-spacing:.04em; text-transform:none; font-weight:600; }
+  .pill.light { background:#eef2f7; color:var(--navy); }
+  .ltop { background:#fff; padding-bottom:28px; }
+  .ltop-grid { display:grid; grid-template-columns:minmax(0, 1fr) 360px; gap:24px; align-items:start; }
+  .ltop-photo { position:relative; border-radius:10px; overflow:hidden; background:var(--navy); }
+  .ltop-photo img { display:block; width:100%; height:min(62vh, 540px); object-fit:cover; }
+  .ltop-photo .noimg { height:min(50vh, 420px); display:flex; align-items:center; justify-content:center; color:#fff; font-family:Montserrat, sans-serif; font-weight:800; font-size:26px; padding:30px; text-align:center; }
+  .ltop-photo .roombtn { position:absolute; left:16px; bottom:16px; box-shadow:0 6px 20px rgba(0,0,0,.35); }
+  .lcontact { position:sticky; top:86px; display:flex; flex-direction:column; gap:12px; }
+  .flyerbtn { display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; padding:13px 16px; border-radius:8px; border-bottom:3px solid var(--gold); }
+  .flyerbtn:hover { background:var(--navy2); }
+  .bk { display:flex; gap:14px; align-items:flex-start; padding:14px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+  .bk-av { flex:none; width:64px; height:64px; border-radius:50%; border:2px solid var(--gold); background:#fff no-repeat; background-size:296px auto; background-position:-117px 0; }
+  .bk-i { min-width:0; display:flex; flex-direction:column; gap:2px; }
+  .bk-n { font-family:Montserrat, sans-serif; font-weight:800; color:var(--navy); font-size:17px; }
+  .bk-t { color:var(--muted); font-size:13px; margin-bottom:4px; }
+  .bk-i a { color:var(--navy); text-decoration:none; font-size:14px; font-weight:600; }
+  .bk-i a:hover { text-decoration:underline; }
+  .bk-i a.em { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .rinfo { border:1px solid var(--line); border-radius:10px; padding:14px; display:flex; flex-direction:column; gap:8px; background:var(--bg); }
+  .rinfo-h { font-family:Montserrat, sans-serif; font-weight:800; color:var(--navy); }
+  .rinfo input, .rinfo textarea { padding:9px 11px; border:1px solid #cdd5df; border-radius:6px; font:inherit; font-size:14px; resize:vertical; }
+  .rinfo-n { font-size:11.5px; color:var(--muted); }
+  .callbar { display:none; }
+  @media (max-width:900px) {
+    .ltop-grid { grid-template-columns:1fr; }
+    .lcontact { position:static; }
+    .lhead .prices { text-align:left; }
+    .ltop-photo img { height:auto; max-height:60vh; }
+    .callbar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:40; background:var(--navy); border-top:3px solid var(--gold); }
+    .callbar a { flex:1; text-align:center; color:#fff; text-decoration:none; font-weight:700; padding:14px 6px; }
+    .callbar a + a { border-left:1px solid rgba(255,255,255,.2); }
+    body { padding-bottom:52px; }
+  }
   /* Deal room (after registering) */
   .room-meta { margin-top:18px; color:#9fb3cc; font-size:14px; }
   .room-app { scroll-margin-top:84px; background:#fff; color:var(--ink); border-radius:14px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.35); }
@@ -260,21 +302,42 @@
 
 
 
-<div class="hero" style="background-image:url('img/photo-1.jpg')">
-  <div class="wrap">
-    <div>
-      <div class="pills"><span class="pill">For Sale</span><span class="pill" style="background:#fff">Land</span></div>
-      <h1>6.10 Acres with NC 55 Frontage</h1>
-      <div class="sub">1548 E Williams St, Apex, NC 27539</div>
-      <div class="tag">±6.1 AC Commercial Land · PC-CZ</div>
-      <div class="btns">
-        <a class="btn gold" href="#contact">Request Information</a>
-        <a class="btn ghost" href="#dealroom">Enter Deal Room</a>
-      </div>
-    </div>
-    <div class="prices"><div class="price"><div class="k">Sale Price</div><div class="v">Negotiable</div></div></div>
+<div class="lhead"><div class="wrap">
+  <div>
+    <div class="pills"><span class="pill">For Sale</span><span class="pill light">Land</span></div>
+    <h1>6.10 Acres with NC 55 Frontage</h1>
+    <div class="sub">1548 E Williams St, Apex, NC 27539</div>
+    <div class="tag">±6.1 AC Commercial Land · PC-CZ</div>
   </div>
-</div>
+  <div class="prices"><div class="price"><div class="v">Negotiable</div><div class="k">Sale Price</div></div></div>
+</div></div>
+
+<div class="ltop"><div class="wrap ltop-grid">
+  <div class="ltop-photo">
+    <a href="#photos"><img src="img/photo-1.jpg" alt="Aerial with site boundary along NC-55"></a>
+    <a class="btn gold roombtn" href="#dealroom">🔒 Enter Deal Room</a>
+  </div>
+  <aside class="lcontact" id="lcontact">
+    <a class="flyerbtn" href="1548-e-williams-st-apex-flyer.pdf" target="_blank" rel="noopener">⬇ Download Flyer (PDF)</a>
+    <div class="bk">
+      <span class="bk-av" style="background-image:url('img/logo.png')"></span>
+      <div class="bk-i"><div class="bk-n">Cameron Wilson</div><div class="bk-t">Broker · South Atlantic Sites</div>
+        <a href="tel:9197063619" title="Mobile">📱 919-706-3619</a>
+        <a href="mailto:cam@southatlanticsites.com?subject=Inquiry%3A%206.10%20Acres%20with%20NC%2055%20Frontage" class="em">✉ cam@southatlanticsites.com</a></div>
+    </div>
+    
+    <form class="rinfo" id="rinfo">
+      <div class="rinfo-h">Request More Info</div>
+      <input id="riName" placeholder="Name" autocomplete="name">
+      <input id="riEmail" type="email" placeholder="Email" autocomplete="email" required>
+      <input id="riPhone" type="tel" placeholder="Phone (optional)" autocomplete="tel">
+      <textarea id="riMsg" rows="3" placeholder="Message (optional)"></textarea>
+      <button class="btn navy" type="submit">Send</button>
+      <div class="rinfo-n">Opens your email app, addressed to the listing team.</div>
+    </form>
+  </aside>
+</div></div>
+<div class="callbar"><a href="tel:9197063619">📞 Call Cameron</a><a href="mailto:cam@southatlanticsites.com?subject=Inquiry%3A%206.10%20Acres%20with%20NC%2055%20Frontage">✉ Email</a></div>
 
 <div class="specs"><div class="wrap"><div class="spec"><div class="k">Property Type</div><div class="v">Land</div></div><div class="spec"><div class="k">Land Size</div><div class="v">6.1 Acres</div></div><div class="spec"><div class="k">County</div><div class="v">Wake County</div></div><div class="spec"><div class="k">Traffic Count</div><div class="v">50,000 VPD (NC 55)</div></div></div></div>
 
@@ -288,8 +351,7 @@
     </div>
     <div>
       <div class="card"><h3>Highlights</h3><ul class="hl"><li>Zoning: Planned Commercial Conditional Zoning (PC-CZ)</li><li>Utilities: planned sewer from adjacent property; all others at site</li><li>Frontage: ~600&#39; on NC-55</li><li>Access: via NC-55</li><li>Traffic: 50,000 VPD on NC 55 (NCDOT 2024)</li></ul></div><div style="height:22px"></div>
-      <div class="card"><h3>Property Details</h3><table class="facts"><tr><td class="k">Sale Price</td><td class="v">Negotiable</td></tr><tr><td class="k">Property Type</td><td class="v">Land</td></tr><tr><td class="k">Land Size</td><td class="v">6.1 Acres</td></tr><tr><td class="k">Zoning</td><td class="v">Planned Commercial Conditional Zoning (PC-CZ)</td></tr><tr><td class="k">County</td><td class="v">Wake County</td></tr><tr><td class="k">Traffic Count</td><td class="v">50,000 VPD (NC 55)</td></tr><tr><td class="k">Utilities</td><td class="v">Planned sewer connection from adjacent property to the west. All other utilities at the site.</td></tr><tr><td class="k">Parcel ID</td><td class="v">0741824172</td></tr>
-      <tr><td class="k">Address</td><td class="v">1548 E Williams St<br>Apex, NC 27539</td></tr></table></div>
+      <div class="card"><h3>Property Details</h3><table class="facts"><tr><td class="k">Sale Price</td><td class="v">Negotiable</td></tr><tr><td class="k">Property Type</td><td class="v">Land</td></tr><tr><td class="k">Land Size</td><td class="v">6.1 Acres</td></tr><tr><td class="k">Zoning</td><td class="v">Planned Commercial Conditional Zoning (PC-CZ)</td></tr><tr><td class="k">County</td><td class="v">Wake County</td></tr><tr><td class="k">Traffic Count</td><td class="v">50,000 VPD (NC 55)</td></tr><tr><td class="k">Utilities</td><td class="v">Planned sewer connection from adjacent property to the west. All other utilities at the site.</td></tr><tr><td class="k">Parcel ID</td><td class="v">0741824172</td></tr><tr><td class="k">Address</td><td class="v">1548 E Williams St<br>Apex, NC 27539</td></tr></table></div>
     </div>
   </div>
 </section>
@@ -343,8 +405,8 @@
     <div class="eyebrow" style="color:var(--gold)">Confidential</div>
     <h2>Deal Room</h2>
     <p>Due diligence materials for qualified buyers and tenants, organized in one secure place. View any document right in your browser, or download a folder or the full set. Register and accept the confidentiality terms to enter. Access is immediate.</p>
-    <ul class="inside"><li><span>📁 Overview</span><b>1 document</b></li><li><span>📁 Title</span><b>1 document</b></li><li><span>📁 Site Considerations</span><b>1 document</b></li><li><span>📁 Engineering Exhibits</span><b>4 documents</b></li></ul>
-    <div class="room-meta">🔒 7 documents · updated Nov 10, 2026</div>
+    <ul class="inside"><li><span>📁 Overview</span><b>1 document</b></li><li><span>📁 Title</span><b>1 document</b></li><li><span>📁 Site Considerations</span><b>1 document</b></li><li><span>📁 Engineering Exhibits</span><b>4 documents</b></li><li><span>📁 Access</span><b>1 document</b></li></ul>
+    <div class="room-meta">🔒 8 documents · updated Dec 30, 2026</div>
   </div>
   <div class="rbox">
     
@@ -390,7 +452,7 @@
 
 <section id="contact" class="sec"><div class="wrap">
   <div class="eyebrow">Contact</div><h2>Talk to the Listing Team</h2>
-  <div class="brokers"><div class="card broker"><div class="nm">Cameron Wilson</div><div class="co">South Atlantic Sites</div>
+  <div class="brokers"><div class="card broker"><div class="nm">Cameron Wilson</div><div class="co">Broker · South Atlantic Sites</div>
       <a class="l" href="tel:9197063619">919-706-3619</a>
       <a class="l" href="mailto:cam@southatlanticsites.com?subject=Inquiry%3A%206.10%20Acres%20with%20NC%2055%20Frontage">cam@southatlanticsites.com</a>
       <div class="b2"><a class="btn gold" href="tel:9197063619">Call</a><a class="btn navy" href="mailto:cam@southatlanticsites.com?subject=Inquiry%3A%206.10%20Acres%20with%20NC%2055%20Frontage">Email</a></div></div>
@@ -442,6 +504,17 @@
   }
 
 })();
+// "Request More Info": opens the visitor's email app, addressed to the listing team.
+(function (C) {
+  var f = document.getElementById("rinfo");
+  if (!f || !C.to) return;
+  f.onsubmit = function (e) {
+    e.preventDefault();
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var body = "Name: " + v("riName") + "\nEmail: " + v("riEmail") + "\nPhone: " + v("riPhone") + "\n\n" + v("riMsg") + "\n\n(Sent from " + location.href + ")";
+    location.href = "mailto:" + C.to + "?" + (C.cc.length ? "cc=" + encodeURIComponent(C.cc.join(",")) + "&" : "") + "subject=" + encodeURIComponent(C.subject) + "&body=" + encodeURIComponent(body);
+  };
+})({"to":"cam@southatlanticsites.com","cc":[],"subject":"Inquiry: 6.10 Acres with NC 55 Frontage","preview":false});
 (function roomApp(R) {
   var gate = document.getElementById("roomGate"), app = document.getElementById("roomApp"), form = document.getElementById("rForm");
   if (!app) return;
